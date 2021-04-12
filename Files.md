@@ -12,3 +12,8 @@
 * [Database Design](https://github.com/TCNJ-degoodj/stage-iv-group-8/blob/main/docs/Stage%20IV%20-%20Design.pdf)
 
 ## Stage V
+* [Tables & Queries](https://github.com/TCNJ-degoodj/stage-v-group-8/blob/main/docs/Stage%20V(a)%20-%20Tables%20and%20Queries.pdf)
+* [DDL script](https://github.com/TCNJ-degoodj/stage-v-group-8/blob/main/scripts/DDL.sql)
+* [DML script](https://github.com/TCNJ-degoodj/stage-v-group-8/blob/main/scripts/DML.sql)
+* [Views script](https://github.com/TCNJ-degoodj/stage-v-group-8/blob/main/scripts/views.sql)
+* [Command Log](https://github.com/TCNJ-degoodj/stage-v-group-8/blob/main/scripts/log)
