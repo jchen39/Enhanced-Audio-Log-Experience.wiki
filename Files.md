@@ -17,3 +17,9 @@
 * [DML script](https://github.com/TCNJ-degoodj/stage-v-group-8/blob/main/scripts/DML.sql)
 * [Views script](https://github.com/TCNJ-degoodj/stage-v-group-8/blob/main/scripts/views.sql)
 * [Command Log](https://github.com/TCNJ-degoodj/stage-v-group-8/blob/main/scripts/log)
+
+## Stage VI
+*[Presentation Slides](https://github.com/TCNJ-degoodj/stage-v-group-8/blob/main/docs/Project%20presentation.pdf)
+
+## Stage VII
+*[Final Project Report](https://github.com/TCNJ-degoodj/stage-v-group-8/blob/main/docs/Stage%20VII%20-%20Transition_%20Final%20Project%20Report.pdf)
